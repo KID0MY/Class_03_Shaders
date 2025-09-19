@@ -26,12 +26,16 @@ Material:
     m_TexEnvs:
     - _BaseMap:
         m_Texture: {fileID: 2800000, guid: 8db1ac3b0ee06b440874b28367744b6a, type: 3}
-        m_Scale: {x: 6, y: 6}
+        m_Scale: {x: 2, y: 3}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _RimPower: 3
+    - _RimStrenght: 0.5
+    - _RimStrength: 1
     - _UVSET: 0
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RimColor: {r: 1, g: 0.62296605, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
